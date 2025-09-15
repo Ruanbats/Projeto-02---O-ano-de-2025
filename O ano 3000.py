@@ -1,0 +1,7 @@
+print("Em que ano você nasceu?")
+nascimento = input()
+nascimento = int(nascimento)
+print("Em que ano você deseja saber sua idade?")
+ano = input()
+ano = int(ano)
+print("Em", ano, "você terá", ano - nascimento, "anos!")
